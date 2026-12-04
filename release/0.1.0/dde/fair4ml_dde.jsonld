@@ -12,7 +12,7 @@
           {
                "@id": "fair4ml:MLModel",
                "@type": "rdfs:Class",
-               "rdfs:comment": "Class to represent Machine Learning models that can be run for some task (e.g., those available in HuggingFace). A Machine Learning model may have more than one model distribution.<h3>FAIR4ML official release</h3><p>The official FAIR4ML release is available at <a href:'https://w3id.org/fair4ml' target='_blank'></a>, this is a staging area just to make extension and maintenace easier</p>",
+               "rdfs:comment": "Class to represent Machine Learning models that can be run for some task (e.g., those available in HuggingFace). A Machine Learning model may have more than one model distribution.<h4>FAIR4ML official release</h4><p>The official FAIR4ML release is available at https://w3id.org/fair4ml, this is a staging area just to make extension and maintenace easier</p>",
                "rdfs:label": "MLModel",
                "rdfs:subClassOf": {
                     "@id": "schema:CreativeWork"
@@ -21,7 +21,7 @@
           {
                "@id": "fair4ml:MLModelEvaluation",
                "@type": "rdfs:Class",
-               "rdfs:comment": "Class to represent the evaluation of a Machine Learning model.<h3>FAIR4ML official release</h3><p>The official FAIR4ML release is available at <a href:'https://w3id.org/fair4ml' target='_blank'></a>, this is a staging area just to make extension and maintenace easier</p>",
+               "rdfs:comment": "Class to represent the evaluation of a Machine Learning model.<h4>FAIR4ML official release</h4><p>The official FAIR4ML release is available at https://w3id.org/fair4ml, this is a staging area just to make extension and maintenace easier</p>",
                "rdfs:label": "MLModelEvaluation",
                "rdfs:subClassOf": {
                     "@id": "schema:CreativeWork"
