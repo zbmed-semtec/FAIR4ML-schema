@@ -5,59 +5,58 @@
           "owl": "http://www.w3.org/2002/07/owl#",
           "schema":"http://schema.org/",
           "codemeta": "https://w3id.org/codemeta/",
-          "fair4ml": "https://discovery.biothings.io/ns/fair4ml/",
           "cr": "http://mlcommons.org/croissant/"
      },
      "@graph": [
           {
-               "@id": "fair4ml:MLModel",
+               "@id": "MlModel",
                "@type": "rdfs:Class",
                "rdfs:comment": "Class to represent Machine Learning models that can be run for some task (e.g., those available in HuggingFace). A Machine Learning model may have more than one model distribution.",
-               "rdfs:label": "MLModel",
+               "rdfs:label": "MlModel",
                "rdfs:subClassOf": {
                     "@id": "schema:CreativeWork"
                }
           },
           {
-               "@id": "fair4ml:MLModelEvaluation",
+               "@id": "MlModelEvaluation",
                "@type": "rdfs:Class",
                "rdfs:comment": "Class to represent the evaluation of a Machine Learning model.",
-               "rdfs:label": "MLModelEvaluation",
+               "rdfs:label": "MlModelEvaluation",
                "rdfs:subClassOf": {
                     "@id": "schema:CreativeWork"
                }
           },
           {
-               "@id": "fair4ml:legal",
+               "@id": "legal",
                "@type": "rdf:Property",
                "rdfs:comment": "Considerations with respect to legal aspects.",
                "rdfs:label": "legal",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
                }
           },
           {
-               "@id": "fair4ml:ethicalSocial",
+               "@id": "ethicalSocial",
                "@type": "rdf:Property",
                "rdfs:comment": "Considerations with respect to ethical and social aspects.",
                "rdfs:label": "ethicalSocial",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
                }
           },
           {
-               "@id": "fair4ml:evaluatedOn",
+               "@id": "evaluatedOn",
                "@type": "rdf:Property",
                "rdfs:comment": "Dataset used for evaluating the model. The dataset used for evaluation may not have been part of the train/test/validation (e.g., a benchmark, extrinsic validation).",
                "rdfs:label": "evaluatedOn",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": 
                {
@@ -65,48 +64,48 @@
                }
           },
           {
-               "@id": "fair4ml:hasEvaluation",
+               "@id": "hasEvaluation",
                "@type": "rdf:Property",
                "rdfs:comment": "Relationship to point to an evaluation for the model. It may be an evaluation coming from the training process or with a totally unseen dataset used only for evaluation purposes (e.g., a benchmark, extrinsic validation).",
                "rdfs:label": "hasEvaluation",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                }
           },
           {
-               "@id": "fair4ml:fineTunedFrom",
+               "@id": "fineTunedFrom",
                "@type": "rdf:Property",
                "rdfs:comment": "Relationship to point to the source model used for fine tuning (if this model was fine-tuned from another one).",
                "rdfs:label": "fineTunedFrom",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                }
           },
           {
-               "@id": "fair4ml:hasCO2eEmissions",
+               "@id": "hasCO2eEmissions",
                "@type": "rdf:Property",
                "rdfs:comment": "Amount of CO2 equivalent emissions produced by training the model. The unit should be included in the field (e.g., 10 tonnes).",
                "rdfs:label": "hasCO2eEmissions",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
                }
           },
           {
-               "@id": "fair4ml:intendedUse",
+               "@id": "intendedUse",
                "@type": "rdf:Property",
                "rdfs:comment": "Purpose and intended use stated to enable users to make a decision as to the suitability of this creative work (e.g., lab protocol, machine learning model, software) to their experimental problem or own use case.",
                "rdfs:label": "intendedUse",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Text"
@@ -119,12 +118,12 @@
                }]
           },
           {
-               "@id": "fair4ml:mlTask",
+               "@id": "mlTask",
                "@type": "rdf:Property",
                "rdfs:comment": "ML task addressed by this ML software or model (e.g., binary classification).",
                "rdfs:label": "mlTask",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Text"
@@ -134,12 +133,12 @@
                }]
           },
           {
-               "@id": "fair4ml:modelCategory",
+               "@id": "modelCategory",
                "@type": "rdf:Property",
                "rdfs:comment": "Category of this ML model (e.g., Supervised, Unsupervised, Semi-supervised, Reinforcement), learning architecture (e.g., CNN, transformer), underlying algorithm (e.g., logistic regression, random forest, LLM).",
                "rdfs:label": "modelCategory",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Text"
@@ -149,24 +148,24 @@
                }] 
           },
           {
-               "@id": "fair4ml:modelRisksBiasLimitations",
+               "@id": "modelRisksBiasLimitations",
                "@type": "rdf:Property",
                "rdfs:comment": "Description of the risks and biases of the model, in a human-readable manner.",
                "rdfs:label": "modelRisksBiasLimitations",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
                }
           },
           {
-               "@id": "fair4ml:sharedBy",
+               "@id": "sharedBy",
                "@type": "rdf:Property",
                "rdfs:comment": "Person or Organization who shared the model online (e.g., uploading it to HuggingFace).",
                "rdfs:label": "sharedBy",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Person"
@@ -176,12 +175,12 @@
                }] 
           },
           {
-               "@id": "fair4ml:testedOn",
+               "@id": "testedOn",
                "@type": "rdf:Property",
                "rdfs:comment": "Link to the dataset used to test the model (following train/test/validation splits).",
                "rdfs:label": "testedOn",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Dataset"
@@ -191,12 +190,12 @@
                }]
           },
           {
-               "@id": "fair4ml:trainedOn",
+               "@id": "trainedOn",
                "@type": "rdf:Property",
                "rdfs:comment": "AI-ready dataset (after pre-processing) used for the training and optimization of this ML model.",
                "rdfs:label": "trainedOn",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Dataset"
@@ -206,36 +205,36 @@
                }]
           },
           {
-               "@id": "fair4ml:usageInstructions",
+               "@id": "usageInstructions",
                "@type": "rdf:Property",
                "rdfs:comment": "Description of the instructions needed to run the model (e.g., to do inference on a task). Code snippets may be used for illustration.",
                "rdfs:label": "usageInstructions",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
                }
           },
           {
-               "@id": "fair4ml:codeSampleSnippet",
+               "@id": "codeSampleSnippet",
                "@type": "rdf:Property",
                "rdfs:comment": "Code snippet with a usage example of the model.",
                "rdfs:label": "codeSampleSnippet",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
                }
           },
           {
-               "@id": "fair4ml:validatedOn",
+               "@id": "validatedOn",
                "@type": "rdf:Property",
                "rdfs:comment": "Link to the dataset used to validate the model. Typically the training dataset is a separated set from the train/testing set.",
                "rdfs:label": "validatedOn",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                },
                "schema:rangeIncludes":
                {
@@ -243,36 +242,36 @@
                }
           },
           {
-               "@id": "fair4ml:evaluatedMLModel",
+               "@id": "evaluatedMlModel",
                "@type": "rdf:Property",
-               "rdfs:comment": "MLModel evaluated with this evaluation. Reverse property: fair4ml:hasEvaluation.",
-               "rdfs:label": "evaluatedMLModel",
+               "rdfs:comment": "MlModel evaluated with this evaluation. Reverse property: hasEvaluation.",
+               "rdfs:label": "evaluatedMlModel",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                },
                "schema:rangeIncludes": {
-                    "@id": "fair4ml:MLModel"
+                    "@id": "MlModel"
                }
           },
           {
-               "@id": "fair4ml:evaluationDataset",
+               "@id": "evaluationDataset",
                "@type": "rdf:Property",
                "rdfs:comment": "Dataset used for the evaluation.",
                "rdfs:label": "evaluationDataset",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                },
                "schema:rangeIncludes": {
                     "@id": "cr:Dataset"
                }
           },
           {
-               "@id": "fair4ml:evaluationMetrics",
+               "@id": "evaluationMetrics",
                "@type": "rdf:Property",
                "rdfs:comment": "Description of the metrics used for evaluating the ML model. Example with Text:  [\"Precision: 0.8\", \"Mean: 0.9\"].  Example with PropertyValue:  [{minValue: 0.0, maxValue: 1.0, value: 0.8, measurementTechnique: \"Precision\"} ...]",
                "rdfs:label": "evaluationMetrics",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Text"
@@ -280,12 +279,12 @@
                
           },
           {
-               "@id": "fair4ml:evaluationResults",
+               "@id": "evaluationResults",
                "@type": "rdf:Property",
                "rdfs:comment": "Summary of the results from the evaluation.",
                "rdfs:label": "evaluationResults",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                },
                "schema:rangeIncludes": [{
                     "@id": "schema:Text"
@@ -295,24 +294,24 @@
                }]
           },
           {
-               "@id": "fair4ml:evaluationSoftware",
+               "@id": "evaluationSoftware",
                "@type": "rdf:Property",
                "rdfs:comment": "Code used to performed the evaluation.",
                "rdfs:label": "evaluationSoftware",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:SoftwareSourceCode"
                }
           },
           {
-               "@id": "fair4ml:extrinsicEvaluation",
+               "@id": "extrinsicEvaluation",
                "@type": "rdf:Property",
                "rdfs:comment": "Indicates whether this evaluation is extrinsic, i.e., done with an existing model, outside the model training scope, and with a totally unseen dataset. It could be done by third-parties or by the authors of the model.",
                "rdfs:label": "extrinsicEvaluation",
                "schema:domainIncludes": {
-                    "@id": "fair4ml:MLModelEvaluation"
+                    "@id": "MlModelEvaluation"
                },
                "schema:rangeIncludes": {
                     "@id": "schema:Boolean"
