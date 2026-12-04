@@ -317,6 +317,85 @@
                "schema:rangeIncludes": {
                     "@id": "schema:Boolean"
                }
+          },
+          {
+              "@id": "codemeta:readme",
+              "@type": "rdf:Property",
+              "rdfs:comment": "Link to software Readme file.",
+              "rdfs:label": "codemeta:readme",
+              "domainIncludes": {
+                "@id": "fair4ml:MLModel"
+              },
+              "rangeIncludes": [
+                {
+                  "@id": "URL"
+                }
+              ]
+          },
+          {
+              "@id": "distribution",
+              "@type": "rdf:Property",
+              "rdfs:comment": "A downloadable form of this dataset, at a specific location, in a specific format. This property can be repeated if different variations are available. There is no expectation that different downloadable distributions must contain exactly equivalent information (see also DCAT on this point). Different distributions might include or exclude different subsets of the entire dataset, for example.",
+              "rdfs:label": "distribution",
+              "domainIncludes": {
+                "@id": "fair4ml:MLModel"
+              },
+              "rangeIncludes": [
+                {
+                  "@id": "DataDownload"
+                }
+              ]
+          },
+          {
+              "@id": "codemeta:referencePublication",
+              "@type": "rdf:Property",
+              "rdfs:comment": "An academic publication related to the software.",
+              "rdfs:label": "codemeta:referencePublication",
+              "domainIncludes": {
+                "@id": "fair4ml:MLModel"
+              },
+              "rangeIncludes": [
+                {
+                  "@id": "ScholarlyArticle"
+                }
+              ]
+          },
+          {
+              "@id": "releaseNotes",
+              "@type": "rdf:Property",
+              "rdfs:comment": "Description of what changed in this version.",
+              "rdfs:label": "releaseNotes",
+              "domainIncludes": {
+                "@id": "fair4ml:MLModel"
+              },
+              "rangeIncludes": [
+                {
+                  "@id": "Text"
+                },
+                {
+                  "@id": "URL"
+                }
+              ]
+          },
+          {
+              "@id": "codemeta:developmentStatus",
+              "@type": "rdf:Property",
+              "rdfs:comment": "Description of development status, e.g. Active, inactive, suspended. See repostatus.org.",
+              "rdfs:label": "codemeta:developmentStatus",
+              "domainIncludes": {
+                "@id": "fair4ml:MLModel"
+              },
+              "rangeIncludes": [
+                {
+                  "@id": "Text"
+                },
+                {
+                  "@id": "DefinedTerm"
+                },
+                {
+                  "@id": "URL"
+                }
+              ]
           }
      ]
 }
