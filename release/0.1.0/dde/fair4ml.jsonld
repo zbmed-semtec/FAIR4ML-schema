@@ -50,68 +50,6 @@
      },
      "@graph": [
           {
-               "@id": "https://w3id.org/fair4ml/",
-               "name": [
-                    "FAIR4ML JSON-LD Context"
-               ],
-               "version": "0.1.0",
-               "url": {
-                    "@id": "https://w3id.org/fair4ml/0.1.0"
-               },
-               "schema:schemaVersion": {
-                    "@id": "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/26.0/schemaorg-all-http.jsonld"
-               },
-               "license": {
-                    "@id": "https://creativecommons.org/licenses/by-sa/4.0/"
-               },
-               "owl:versionIRI": {
-                    "@id": "https://w3id.org/fair4ml/0.1.0"
-               },
-               "schema:releaseDate": "2024-16-04",
-               "schema:codeRepository": {
-                    "@id": "https://github.com/RDA-FAIR4ML/FAIR4ML-schema"
-               },
-               "schema:author":[
-                    {
-                         "@type": "Person",
-                         "schema:name":"Leyla-Jael Castro"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Daniel Garijo"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Dietrich Rebholz-Schuhmann"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Dhwani Solanki"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Jenifer Tabita Ciuciu-Kiss"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Dan Katz"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Lars Eklund"
-                    },
-                    {
-                         "@type": "Person",
-                         "schema:name":"Gnana Bharathy"
-                    },
-                    {
-                         "@type": "Organization",
-                         "schema:name":"Research Data Alliance FAIR4ML Task Force"
-                    }
-
-               ]
-          },
-          {
                "@id": "fair4ml:MLModel",
                "@type": "rdfs:Class",
                "rdfs:comment": "Class to represent Machine Learning models that can be run for some task (e.g., those available in HuggingFace). A Machine Learning model may have more than one model distribution.",
