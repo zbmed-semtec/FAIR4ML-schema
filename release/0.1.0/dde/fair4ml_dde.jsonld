@@ -1,0 +1,34 @@
+{
+  "@context": {
+    "schema": "http://schema.org/",
+    "fair4ml": "https://discovery.biothings.io/ns/fair4ml/"
+  },
+  "@graph": [
+    {
+      "@id": "fair4ml:MLModel",
+      "@type": "rdfs:Class",
+      "rdfs:comment": "Class to represent Machine Learning models that can be run for some task (e.g., those available in HuggingFace). A Machine Learning model may have more than one model distribution.",
+      "rdfs:label": "MLModel",
+      "rdfs:subClassOf": {
+        "@id": "schema:CreativeWork"
+      },
+      "schemaVersion": [
+        "https://schema.org/docs/releases.html#v30.1"
+      ]
+    },
+    {
+      "@id": "fair4ml:legal",
+      "@type": "rdf:Property",
+      "rdfs:comment": "Considerations with respect to legal aspects.",
+      "rdfs:label": "legal",
+      "schema:domainIncludes": {
+        "@id": "fair4ml:MLModel"
+      },
+      "schema:rangeIncludes": [
+        {
+          "@id": "schema:Text"
+        }
+      ]
+    }
+  ]
+}
